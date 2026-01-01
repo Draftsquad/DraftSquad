@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial=1.0" />
+    <title>DraftSquad - Camisas Deportivas</title>
+    <style>
+        :root {
+            --color-principal:#0b8fda;
+            --color-secundario:#111827;
+            --color-acento:#10b981;
+            --color-fondo:#f3f4f6;
+            --color-texto:#111827;
+            --radius:12px;
+            --shadow:0 10px 25px rgba(0,0,0,0.08);
+        }
+        *{box-sizing:border-box;margin:0;padding:0;}
+        body{
+            font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+            background:var(--color-fondo);
+            color:var(--color-texto);
+        }
+        header{
+            position:sticky;
+            top:0;
+            background:rgba(17,24,39,0.97);
+            color:white;
+            backdrop-filter:blur(10px);
+        }
+        .nav{
+            max-width:1100px;
+            margin:auto;
+            padding:0.75rem 1.25rem;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+        .logo{font-size:1.35rem;font-weight:700;}
+        .logo span{color:var(--color-principal);}
+        .nav-links{display:flex;gap:1rem;font-size:0.95rem;}
+        .nav-links a{opacity:0.85;color:white;text-decoration:none;}
+        .nav-links a:hover{opacity:1;color:var(--color-principal);}
+        .btn-nav{
+            padding:0.45rem 0.9rem;
+            background:var(--color-principal);
+            border-radius:999px;
+            text-decoration:none;
+            color:white;
+            font-size:0.9rem;
+        }
+        main{
+            max-width:1100px;
+            margin:auto;
+            padding:1.5rem 1.25rem 3rem;
+        }
+        .hero{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:2rem;
+            align-items:center;
+        }
+        .hero-text h1{font-size:2.4rem;margin-bottom:0.5rem;}
+        .hero-text h1 span{color:var(--color-principal);}
+        .hero-text p{color:#4b5563;margin-bottom:1.2rem;}
+        .badge{
+            background:white;border:1px solid #e5e7eb;
+            padding:0.25rem 0.7rem;border-radius:999px;font-size:0.8rem;
+        }
+        .hero-badges{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.3rem;}
+        .btn{
+            display:inline-flex;align-items:center;justify-content:center;
+            padding:0.7rem 1.2rem;border-radius:999px;font-weight:500;
+            cursor:pointer;border:none;text-decoration:none;
+        }
+        .btn-primary{
+            background:linear-gradient(135deg,var(--color-principal),#2563eb);
+            color:white;box-shadow:var(--shadow);
+        }
+        .btn-outline{
+            background:transparent;color:#1f2937;border:1px solid #9ca3af;
+        }
+        .hero-image{
+            background:radial-gradient(circle at top left,#1d4ed8,#0b1120);
+            padding:1.4rem;border-radius:22px;box-shadow:var(--shadow);color:white;
+        }
+        .jersey-shape{
+            width:100%;aspect-ratio:4/3;border-radius:16px;
+            background:linear-gradient(145deg,#f97316,#22c55e,#0ea5e9);
+            display:flex;align-items:center;justify-content:center;
+            font-size:2rem;font-weight:700;text-transform:uppercase;
+            margin-bottom:1rem;
+        }
+        .section-title{font-size:1.4rem;margin:1.5rem 0 0.75rem;}
+        .section-subtitle{color:#6b7280;margin-bottom:1.5rem;}
+        .products-grid{
+            display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;
+        }
+        .product-card{
+            background:white;border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;
+        }
+        .product-image{
+            border-radius:10px;aspect-ratio:4/3;
+            background:linear-gradient(135deg,#0ea5e9,#22c55e);
+            display:flex;align-items:center;justify-content:center;
+            font-size:1rem;color:white;font-weight:700;margin-bottom:0.7rem;
+        }
+        .price{font-size:1rem;font-weight:700;color:var(--color-acento);margin:0.3rem 0 0.6rem;}
+        select{
+            padding:0.35rem 0.5rem;border-radius:999px;border:1px solid #d1d5db;
+        }
+        .btn-whatsapp{background:#22c55e;color:white;width:100%;margin-top:0.6rem;}
+        .card{
+            background:white;border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;margin-top:1rem;
+        }
+        .contact{
+            background:white;padding:1rem;border-radius:var(--radius);box-shadow:var(--shadow);margin-top:2rem;
+        }
+        @media(max-width:800px){
+            .hero{grid-template-columns:1fr;}
+            .nav-links{display:none;}
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <nav class="nav">
+        <div class="logo">Draft<span>Squad</span></div>
+        <div class="nav-links">
+            <a href="#productos">Productos</a>
+            <a href="#como-comprar">Cómo comprar</a>
+            <a href="#contacto">Contacto</a>
+            <a href="https://wa.me/50377319336" class="btn btn-nav" target="_blank">WhatsApp</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Camisas deportivas <span>DraftSquad</span></h1>
+            <p>Modelos para fútbol, baloncesto y entreno. Calidad premium y tallas para todos.</p>
+
+            <div class="hero-badges">
+                <span class="badge">Envíos a todo el país</span>
+                <span class="badge">Pedidos por WhatsApp</span>
+                <span class="badge">Tallas S · M · L · XL</span>
+            </div>
+
+            <a href="#productos" class="btn btn-primary">Ver catálogo</a>
+            <a href="#como-comprar" class="btn btn-outline">Cómo comprar</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="jersey-shape">DS</div>
+            <p><strong>DraftSquad</strong> · Camisas deportivas personalizadas.</p>
+        </div>
+    </section>
+
+    <section id="productos">
+        <h2 class="section-title">Camisas disponibles</h2>
+        <p class="section-subtitle">Selecciona la camisa y contáctanos por WhatsApp.</p>
+
+        <div class="products-grid">
+
+            <article class="product-card" data-product="Camisa Fútbol Azul">
+                <div class="product-image">Fútbol Azul</div>
+                <h3>Camisa de fútbol azul</h3>
+                <p>Tejido transpirable y resistente.</p>
+                <div class="price">$14.99</div>
+
+                <label>Talla:</label>
+                <select class="talla-select">
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+
+                <button class="btn btn-whatsapp" data-whatsapp-button>Comprar por WhatsApp</button>
+            </article>
+
+            <article class="product-card" data-product="Camisa Entreno Negra">
+                <div class="product-image" style="background: linear-gradient(135deg,#111827,#6b7280);">
+                    Entreno Pro
+                </div>
+                <h3>Camisa de entreno negra</h3>
+                <p>Perfecta para gimnasio o running.</p>
+                <div class="price">$12.99</div>
+
+                <label>Talla:</label>
+                <select class="talla-select">
+                    <option>S</option>
+                    <option>M</option>
+                    <option selected>L</option>
+                    <option>XL</option>
+                </select>
+
+                <button class="btn btn-whatsapp" data-whatsapp-button>Comprar por WhatsApp</button>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="como-comprar">
+        <h2 class="section-title">Cómo hacer tu pedido</h2>
+
+        <div class="card">
+            <h3>Pasos:</h3>
+            <ul>
+                <li>Elige la camisa y talla.</li>
+                <li>Haz clic en "Comprar por WhatsApp".</li>
+                <li>Confirma cantidad y dirección.</li>
+                <li>Te enviamos el total y opciones de pago.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact">
+        <h2 class="section-title">Contacto</h2>
+        <p>Para pedidos especiales o por mayor, escríbenos.</p>
+
+        <p><strong>WhatsApp:</strong>  
+            <a href="https://wa.me/50377319336" target="_blank">+503 7731-9336</a>
+        </p>
+
+        <p><strong>Email:</strong> contacto@draftsquad.com</p>
+
+        <a href="https://wa.me/50377319336" class="btn btn-primary" target="_blank">Enviar mensaje</a>
+    </section>
+
+    <footer style="text-align:center;margin-top:2rem;color:#6b7280;">
+        © <span id="year"></span> DraftSquad · Catálogo deportivo.
+    </footer>
+
+</main>
+
+<script>
+    const WHATSAPP_NUMBER = "50377319336";
+
+    const buttons = document.querySelectorAll("[data-whatsapp-button]");
+
+    buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+            const card = btn.closest(".product-card");
+            const productName = card.getAttribute("data-product");
+            const talla = card.querySelector(".talla-select").value;
+
+            const mensaje = `Hola, quiero la camisa: ${productName}, talla: ${talla}. ¿Está disponible?`;
+            const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(mensaje);
+
+            window.open(url, "_blank");
+        });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
